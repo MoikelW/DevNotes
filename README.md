@@ -1,4 +1,4 @@
-# Dev Notes
+# DevNotes
 
 A desktop note widget for coding projects, for Windows.
 

@@ -5,7 +5,7 @@ A desktop note widget for coding projects, for Windows.
 ## Install
 
 1. Open the [latest release](https://github.com/MoikelW/DevNotes/releases/latest).
-2. Download **DevNotes-Setup.exe** and run it.
+2. Download the **DevNotes-Setup** file (for example `DevNotes-Setup-2.6.0.exe`) and run it.
 
 The installer isn't code-signed yet, so Windows may show "Windows protected your PC".
 Choose **More info**, then **Run anyway**.

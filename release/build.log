@@ -1,0 +1,2 @@
+DevNotes.cs(277,22): warning CS0169: The field 'DevNotes.Widget.overDesktop' is never used
+DevNotes.cs(292,20): warning CS0169: The field 'DevNotes.Widget.rail' is never used
